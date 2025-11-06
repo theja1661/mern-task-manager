@@ -5,9 +5,8 @@ const User = require("../models/User");
 
 const router = express.Router();
 
-// =====================
 // REGISTER
-// =====================
+
 router.post("/register", async (req, res) => {
   try {
     const { name, email, password } = req.body;
@@ -33,9 +32,7 @@ router.post("/register", async (req, res) => {
   }
 });
 
-// =====================
-// LOGIN
-// =====================
+
 // LOGIN
 router.post("/login", async (req, res) => {
   try {
@@ -49,9 +46,9 @@ router.post("/login", async (req, res) => {
     const isMatch = await bcrypt.compare(password, user.password);
     if (!isMatch) return res.status(400).json({ message: "Invalid Credentials" });
 
-    // ✅ Correct JWT payload
+    
     const token = jwt.sign(
-      { user: { id: user._id } },   // <-- THIS IS IMPORTANT
+      { user: { id: user._id } },   
       process.env.JWT_SECRET,
       { expiresIn: "1h" }
     );

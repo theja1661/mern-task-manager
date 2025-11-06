@@ -11,7 +11,7 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-// Optional test route
+//testing
 app.get("/test", (req, res) => {
   res.send("Backend is working!");
 });

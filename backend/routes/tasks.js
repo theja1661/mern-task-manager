@@ -3,7 +3,7 @@ const router = express.Router();
 const auth = require("../middleware/auth");
 const Task = require("../models/Task");
 
-// GET all tasks for logged-in user
+// GET all tasks from users
 router.get("/", auth, async (req, res) => {
   try {
     const tasks = await Task.find({ user: req.user.id });
