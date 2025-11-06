@@ -1,0 +1,17 @@
+MERN Task Manager
+
+A simple task manager built using MongoDB, Express, React, and Node.js (MERN stack).
+Users can register, login, and manage their tasks.
+
+Features
+Register and login users
+JWT authentication
+CRUD operations for Tasks (Create, Read, Update, Delete)
+Each task belongs to a user
+
+Tech Stack
+Backend: Node.js, Express.js, MongoDB
+Frontend: React.js
+Authentication: JWT
+
+Setup
